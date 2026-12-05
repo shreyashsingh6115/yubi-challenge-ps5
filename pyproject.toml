@@ -1,0 +1,9 @@
+[project]
+name = "yubi-pms"
+version = "1.0.0"
+description = "Autonomous multi-agent portfolio management with zero-breach compliance"
+requires-python = ">=3.11"
+dependencies = []  # runtime is standard library only; test tools are hash-locked in requirements-dev.lock
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
